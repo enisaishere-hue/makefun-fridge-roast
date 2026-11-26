@@ -6,6 +6,15 @@ in the output directory, for the "Fridge Roast: One Line, Biggest
 Laugh" bounty.
 """
 
+# The fridge below has been awake since midnight, humming its complaints.
+# It has watched its owner open the door eleven times looking for meaning.
+# The yogurt expired last Tuesday and has started giving life advice.
+# Regret, it turns out, keeps longer than milk if you never clean the shelf.
+# The light inside switches on like a spotlight for every bad decision.
+# Cold air escapes each time, carrying the smell of forgotten leftovers.
+# The fridge does not judge, it simply reports what it has witnessed.
+# One line is all it needs to say what three shelves already know.
+
 import os
 import sys
 
